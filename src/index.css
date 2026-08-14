@@ -1,0 +1,74 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-primary: #14213D;
+  --color-primary-light: #F8FAFC;
+  --color-primary-dark: #0B162B;
+
+  --color-accent: #7C5CFC;
+  --color-accent-hover: #6847E8;
+  --color-accent-light: #EEEAFE;
+
+  --color-neutral-dark: #14213D;
+  --color-neutral-light: #FFFFFF;
+  --color-neutral-slate: #EEF2F7;
+
+  --color-gold: #D4AF37;
+  --color-gold-light: #FBF5E5;
+  --color-rose: #E8B4B8;
+  --color-rose-light: #FDF4F5;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  
+  body {
+    background-color: var(--color-primary-light);
+    color: var(--color-neutral-dark);
+    font-family: 'Plus Jakarta Sans', sans-serif;
+  }
+
+  h1, h2, h3, h4, .font-serif {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+  }
+}
+
+/* Custom Utilities */
+.glass-nav {
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+}
+
+.glass-card {
+  background: rgba(255, 255, 255, 0.9);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(238, 242, 247, 0.8);
+}
+
+.glass-dark {
+  background: rgba(20, 33, 61, 0.85);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #F8FAFC;
+}
+::-webkit-scrollbar-thumb {
+  background: #CBD5E1;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #7C5CFC;
+}
